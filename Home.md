@@ -1,1 +1,1 @@
-Welcome to the Software-Authenticator-Plus wiki!
+Welcome to the Software Authenticator Plus wiki!
