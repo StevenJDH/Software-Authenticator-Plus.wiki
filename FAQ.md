@@ -4,4 +4,4 @@
 
 **Q: What programming language does this use?**
 
-**A:** The program was built using Java in Netbeans for JRE 7, but it works on newer IDE versions and JREs.
+**A:** The program was built using Java in Netbeans for JRE 8, but it works on newer IDE versions and JREs.
